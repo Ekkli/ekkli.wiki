@@ -1,0 +1,1 @@
+This document is intended to contain ideas for the Ekkli mission statement.
